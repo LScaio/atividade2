@@ -1,0 +1,507 @@
+Execução de teste para tests\CalculadoraIMC.Tests.xUnit\bin\Debug\net10.0\CalculadoraIMC.Tests.xUnit.dll (.NETCoreApp,Version=v10.0)
+Execução de teste para tests\CalculadoraIMC.Tests.MSTest\bin\Debug\net10.0\CalculadoraIMC.Tests.MSTest.dll (.NETCoreApp,Version=v10.0)
+1 arquivos de teste no total corresponderam ao padrão especificado.1 arquivos de teste no total corresponderam ao padrão especificado.
+
+  Com falha ClassificarIMC_ValoresEntreFaixas_SaoClassificados (24,95,"Normal") [7 ms]
+  Mensagem de erro:
+   Assert.AreEqual falhou. Comprimento esperado da cadeia de caracteres 6, mas foi 0. Expressão "expected": "classificacaoEsperada", "actual" expressão: "classificacao".
+Esperado: "Normal"
+Mas foi:  ""
+-----------^
+  Rastreamento de pilha:
+     at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowAssertAreEqualFailed(Object expected, Object actual, String userMessage) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 665
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.AreEqual[T](T expected, T actual, IEqualityComparer`1 comparer, String message, String expectedExpression, String actualExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 492
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.AreEqual[T](T expected, T actual, String message, String expectedExpression, String actualExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 405
+   at CalculadoraIMC.Tests.MSTest.OperacoesTests.ClassificarIMC_ValoresEntreFaixas_SaoClassificados(Double imc, String classificacaoEsperada) in tests\CalculadoraIMC.Tests.MSTest\OperacoesTests.cs:line 105
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+  Com falha CalcularIMC_AlturaEmCentimetros_LancaExcecao [48 ms]
+  Mensagem de erro:
+   Assert.ThrowsExactly falhou. Tipo de exceção esperado:<System.ArgumentOutOfRangeException> mas nenhuma exceção foi lançada. Expressão "action": "() => _operacoes.CalcularIMC(70, 175)".
+  Rastreamento de pilha:
+     at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.<>c__DisplayClass226_0`1.<IsThrowsFailing>b__0(String userMessage) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 593
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowsException[TException](Action action, Boolean isStrictType, String message, String actionExpression, String assertMethodName) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 330
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowsExactly[TException](Func`1 action, String message, String actionExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 272
+   at CalculadoraIMC.Tests.MSTest.OperacoesTests.CalcularIMC_AlturaEmCentimetros_LancaExcecao() in tests\CalculadoraIMC.Tests.MSTest\OperacoesTests.cs:line 67
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+  Com falha CalcularIMC_ValoresValidos_RetornaIMCCorreto (50,1,6,19,53) [48 ms]
+  Mensagem de erro:
+   Assert.AreEqual falhou. Esperada uma diferença não maior que <0,01> entre o valor esperado <19,53> e o valor real <50>. Expressão "expected": "imcEsperado", "actual" expressão: "imc".
+  Rastreamento de pilha:
+     at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowAssertAreEqualFailed[T](T expected, T actual, T delta, String userMessage) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 679
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.AreEqual(Double expected, Double actual, Double delta, String message, String expectedExpression, String actualExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 1149
+   at CalculadoraIMC.Tests.MSTest.OperacoesTests.CalcularIMC_ValoresValidos_RetornaIMCCorreto(Double peso, Double altura, Double imcEsperado) in tests\CalculadoraIMC.Tests.MSTest\OperacoesTests.cs:line 40
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+  Com falha CalcularIMC_ValoresValidos_RetornaIMCCorreto (45,1,7,15,57) [48 ms]
+  Mensagem de erro:
+   Assert.AreEqual falhou. Esperada uma diferença não maior que <0,01> entre o valor esperado <15,57> e o valor real <45>. Expressão "expected": "imcEsperado", "actual" expressão: "imc".
+  Rastreamento de pilha:
+     at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowAssertAreEqualFailed[T](T expected, T actual, T delta, String userMessage) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 679
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.AreEqual(Double expected, Double actual, Double delta, String message, String expectedExpression, String actualExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 1149
+   at CalculadoraIMC.Tests.MSTest.OperacoesTests.CalcularIMC_ValoresValidos_RetornaIMCCorreto(Double peso, Double altura, Double imcEsperado) in tests\CalculadoraIMC.Tests.MSTest\OperacoesTests.cs:line 40
+   at InvokeStub_OperacoesTests.CalcularIMC_ValoresValidos_RetornaIMCCorreto(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+  Com falha ClassificarIMC_IMCInvalido_LancaExcecao (0) [4 ms]
+  Mensagem de erro:
+   Assert.ThrowsExactly falhou. Tipo de exceção esperado:<System.ArgumentOutOfRangeException> mas nenhuma exceção foi lançada. Expressão "action": "() => _operacoes.ClassificarIMC(imc)".
+  Rastreamento de pilha:
+     at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.<>c__DisplayClass226_0`1.<IsThrowsFailing>b__0(String userMessage) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 593
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowsException[TException](Action action, Boolean isStrictType, String message, String actionExpression, String assertMethodName) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 330
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowsExactly[TException](Func`1 action, String message, String actionExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 272
+   at CalculadoraIMC.Tests.MSTest.OperacoesTests.ClassificarIMC_IMCInvalido_LancaExcecao(Double imc) in tests\CalculadoraIMC.Tests.MSTest\OperacoesTests.cs:line 115
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+  Com falha ClassificarIMC_ConformeTabelaAbeso (40,"Obesidade Grave") [7 ms]
+  Mensagem de erro:
+   Assert.AreEqual falhou. Comprimento esperado da cadeia de caracteres 15, mas foi 0. Expressão "expected": "classificacaoEsperada", "actual" expressão: "classificacao".
+Esperado: "Obesidade Grave"
+Mas foi:  ""
+-----------^
+  Rastreamento de pilha:
+     at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowAssertAreEqualFailed(Object expected, Object actual, String userMessage) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 665
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.AreEqual[T](T expected, T actual, IEqualityComparer`1 comparer, String message, String expectedExpression, String actualExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 492
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.AreEqual[T](T expected, T actual, String message, String expectedExpression, String actualExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 405
+   at CalculadoraIMC.Tests.MSTest.OperacoesTests.ClassificarIMC_ConformeTabelaAbeso(Double imc, String classificacaoEsperada) in tests\CalculadoraIMC.Tests.MSTest\OperacoesTests.cs:line 93
+   at InvokeStub_OperacoesTests.ClassificarIMC_ConformeTabelaAbeso(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+  Com falha CalcularIMC_ValoresValidos_RetornaIMCCorreto (70,1,75,22,86) [48 ms]
+  Mensagem de erro:
+   Assert.AreEqual falhou. Esperada uma diferença não maior que <0,01> entre o valor esperado <22,86> e o valor real <70>. Expressão "expected": "imcEsperado", "actual" expressão: "imc".
+  Rastreamento de pilha:
+     at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowAssertAreEqualFailed[T](T expected, T actual, T delta, String userMessage) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 679
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.AreEqual(Double expected, Double actual, Double delta, String message, String expectedExpression, String actualExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 1149
+   at CalculadoraIMC.Tests.MSTest.OperacoesTests.CalcularIMC_ValoresValidos_RetornaIMCCorreto(Double peso, Double altura, Double imcEsperado) in tests\CalculadoraIMC.Tests.MSTest\OperacoesTests.cs:line 40
+   at InvokeStub_OperacoesTests.CalcularIMC_ValoresValidos_RetornaIMCCorreto(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+  Com falha ClassificarIMC_ValoresEntreFaixas_SaoClassificados (39,95,"Obesidade") [4 ms]
+  Mensagem de erro:
+   Assert.AreEqual falhou. Comprimento esperado da cadeia de caracteres 9, mas foi 0. Expressão "expected": "classificacaoEsperada", "actual" expressão: "classificacao".
+Esperado: "Obesidade"
+Mas foi:  ""
+-----------^
+  Rastreamento de pilha:
+     at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowAssertAreEqualFailed(Object expected, Object actual, String userMessage) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 665
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.AreEqual[T](T expected, T actual, IEqualityComparer`1 comparer, String message, String expectedExpression, String actualExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 492
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.AreEqual[T](T expected, T actual, String message, String expectedExpression, String actualExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 405
+   at CalculadoraIMC.Tests.MSTest.OperacoesTests.ClassificarIMC_ValoresEntreFaixas_SaoClassificados(Double imc, String classificacaoEsperada) in tests\CalculadoraIMC.Tests.MSTest\OperacoesTests.cs:line 105
+   at InvokeStub_OperacoesTests.ClassificarIMC_ValoresEntreFaixas_SaoClassificados(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+  Com falha CalcularIMC_ValoresValidos_RetornaIMCCorreto (130,1,7,44,98) [43 ms]
+  Mensagem de erro:
+   Assert.AreEqual falhou. Esperada uma diferença não maior que <0,01> entre o valor esperado <44,98> e o valor real <130>. Expressão "expected": "imcEsperado", "actual" expressão: "imc".
+  Rastreamento de pilha:
+     at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowAssertAreEqualFailed[T](T expected, T actual, T delta, String userMessage) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 679
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.AreEqual(Double expected, Double actual, Double delta, String message, String expectedExpression, String actualExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 1149
+   at CalculadoraIMC.Tests.MSTest.OperacoesTests.CalcularIMC_ValoresValidos_RetornaIMCCorreto(Double peso, Double altura, Double imcEsperado) in tests\CalculadoraIMC.Tests.MSTest\OperacoesTests.cs:line 40
+   at InvokeStub_OperacoesTests.CalcularIMC_ValoresValidos_RetornaIMCCorreto(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+  Com falha CalcularIMC_AlturaZeroOuNegativa_LancaExcecao (0) [43 ms]
+  Mensagem de erro:
+   Assert.ThrowsExactly falhou. Tipo de exceção esperado:<System.ArgumentOutOfRangeException> mas nenhuma exceção foi lançada. Expressão "action": "() => _operacoes.CalcularIMC(70, altura)".
+  Rastreamento de pilha:
+     at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.<>c__DisplayClass226_0`1.<IsThrowsFailing>b__0(String userMessage) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 593
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowsException[TException](Action action, Boolean isStrictType, String message, String actionExpression, String assertMethodName) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 330
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowsExactly[TException](Func`1 action, String message, String actionExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 272
+   at CalculadoraIMC.Tests.MSTest.OperacoesTests.CalcularIMC_AlturaZeroOuNegativa_LancaExcecao(Double altura) in tests\CalculadoraIMC.Tests.MSTest\OperacoesTests.cs:line 58
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+  Com falha CalcularIMC_PesoZeroOuNegativo_LancaExcecao (0) [48 ms]
+  Mensagem de erro:
+   Assert.ThrowsExactly falhou. Tipo de exceção esperado:<System.ArgumentOutOfRangeException> mas nenhuma exceção foi lançada. Expressão "action": "() => _operacoes.CalcularIMC(peso, 1.75)".
+  Rastreamento de pilha:
+     at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.<>c__DisplayClass226_0`1.<IsThrowsFailing>b__0(String userMessage) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 593
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowsException[TException](Action action, Boolean isStrictType, String message, String actionExpression, String assertMethodName) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 330
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowsExactly[TException](Func`1 action, String message, String actionExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 272
+   at CalculadoraIMC.Tests.MSTest.OperacoesTests.CalcularIMC_PesoZeroOuNegativo_LancaExcecao(Double peso) in tests\CalculadoraIMC.Tests.MSTest\OperacoesTests.cs:line 49
+   at InvokeStub_OperacoesTests.CalcularIMC_PesoZeroOuNegativo_LancaExcecao(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+  Com falha CalcularIMC_ValoresValidos_RetornaIMCCorreto (100,1,8,30,86) [43 ms]
+  Mensagem de erro:
+   Assert.AreEqual falhou. Esperada uma diferença não maior que <0,01> entre o valor esperado <30,86> e o valor real <100>. Expressão "expected": "imcEsperado", "actual" expressão: "imc".
+  Rastreamento de pilha:
+     at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowAssertAreEqualFailed[T](T expected, T actual, T delta, String userMessage) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 679
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.AreEqual(Double expected, Double actual, Double delta, String message, String expectedExpression, String actualExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 1149
+   at CalculadoraIMC.Tests.MSTest.OperacoesTests.CalcularIMC_ValoresValidos_RetornaIMCCorreto(Double peso, Double altura, Double imcEsperado) in tests\CalculadoraIMC.Tests.MSTest\OperacoesTests.cs:line 40
+   at InvokeStub_OperacoesTests.CalcularIMC_ValoresValidos_RetornaIMCCorreto(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+  Com falha CalcularIMC_PesoZeroOuNegativo_LancaExcecao (-70) [48 ms]
+  Mensagem de erro:
+   Assert.ThrowsExactly falhou. Tipo de exceção esperado:<System.ArgumentOutOfRangeException> mas nenhuma exceção foi lançada. Expressão "action": "() => _operacoes.CalcularIMC(peso, 1.75)".
+  Rastreamento de pilha:
+     at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.<>c__DisplayClass226_0`1.<IsThrowsFailing>b__0(String userMessage) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 593
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowsException[TException](Action action, Boolean isStrictType, String message, String actionExpression, String assertMethodName) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 330
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowsExactly[TException](Func`1 action, String message, String actionExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 272
+   at CalculadoraIMC.Tests.MSTest.OperacoesTests.CalcularIMC_PesoZeroOuNegativo_LancaExcecao(Double peso) in tests\CalculadoraIMC.Tests.MSTest\OperacoesTests.cs:line 49
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+  Com falha ObterGrauObesidade_IMCInvalido_LancaExcecao (NaN) [< 1 ms]
+  Mensagem de erro:
+   Assert.ThrowsExactly falhou. Tipo de exceção esperado:<System.ArgumentOutOfRangeException> mas nenhuma exceção foi lançada. Expressão "action": "() => _operacoes.ObterGrauObesidade(imc)".
+  Rastreamento de pilha:
+     at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.<>c__DisplayClass226_0`1.<IsThrowsFailing>b__0(String userMessage) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 593
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowsException[TException](Action action, Boolean isStrictType, String message, String actionExpression, String assertMethodName) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 330
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowsExactly[TException](Func`1 action, String message, String actionExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 272
+   at CalculadoraIMC.Tests.MSTest.OperacoesTests.ObterGrauObesidade_IMCInvalido_LancaExcecao(Double imc) in tests\CalculadoraIMC.Tests.MSTest\OperacoesTests.cs:line 143
+   at InvokeStub_OperacoesTests.ObterGrauObesidade_IMCInvalido_LancaExcecao(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+  Com falha CalcularIMC_AlturaZeroOuNegativa_LancaExcecao (-1,75) [43 ms]
+  Mensagem de erro:
+   Assert.ThrowsExactly falhou. Tipo de exceção esperado:<System.ArgumentOutOfRangeException> mas nenhuma exceção foi lançada. Expressão "action": "() => _operacoes.CalcularIMC(70, altura)".
+  Rastreamento de pilha:
+     at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.<>c__DisplayClass226_0`1.<IsThrowsFailing>b__0(String userMessage) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 593
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowsException[TException](Action action, Boolean isStrictType, String message, String actionExpression, String assertMethodName) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 330
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowsExactly[TException](Func`1 action, String message, String actionExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 272
+   at CalculadoraIMC.Tests.MSTest.OperacoesTests.CalcularIMC_AlturaZeroOuNegativa_LancaExcecao(Double altura) in tests\CalculadoraIMC.Tests.MSTest\OperacoesTests.cs:line 58
+   at InvokeStub_OperacoesTests.CalcularIMC_AlturaZeroOuNegativa_LancaExcecao(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+  Com falha ClassificarIMC_IMCInvalido_LancaExcecao (NaN) [< 1 ms]
+  Mensagem de erro:
+   Assert.ThrowsExactly falhou. Tipo de exceção esperado:<System.ArgumentOutOfRangeException> mas nenhuma exceção foi lançada. Expressão "action": "() => _operacoes.ClassificarIMC(imc)".
+  Rastreamento de pilha:
+     at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.<>c__DisplayClass226_0`1.<IsThrowsFailing>b__0(String userMessage) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 593
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowsException[TException](Action action, Boolean isStrictType, String message, String actionExpression, String assertMethodName) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 330
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowsExactly[TException](Func`1 action, String message, String actionExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 272
+   at CalculadoraIMC.Tests.MSTest.OperacoesTests.ClassificarIMC_IMCInvalido_LancaExcecao(Double imc) in tests\CalculadoraIMC.Tests.MSTest\OperacoesTests.cs:line 115
+   at InvokeStub_OperacoesTests.ClassificarIMC_IMCInvalido_LancaExcecao(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+  Com falha ClassificarIMC_IMCInvalido_LancaExcecao (-5) [< 1 ms]
+  Mensagem de erro:
+   Assert.ThrowsExactly falhou. Tipo de exceção esperado:<System.ArgumentOutOfRangeException> mas nenhuma exceção foi lançada. Expressão "action": "() => _operacoes.ClassificarIMC(imc)".
+  Rastreamento de pilha:
+     at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.<>c__DisplayClass226_0`1.<IsThrowsFailing>b__0(String userMessage) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 593
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowsException[TException](Action action, Boolean isStrictType, String message, String actionExpression, String assertMethodName) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 330
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowsExactly[TException](Func`1 action, String message, String actionExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 272
+   at CalculadoraIMC.Tests.MSTest.OperacoesTests.ClassificarIMC_IMCInvalido_LancaExcecao(Double imc) in tests\CalculadoraIMC.Tests.MSTest\OperacoesTests.cs:line 115
+   at InvokeStub_OperacoesTests.ClassificarIMC_IMCInvalido_LancaExcecao(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+  Com falha ClassificarIMC_ValoresEntreFaixas_SaoClassificados (29,95,"Sobrepeso") [4 ms]
+  Mensagem de erro:
+   Assert.AreEqual falhou. Comprimento esperado da cadeia de caracteres 9, mas foi 0. Expressão "expected": "classificacaoEsperada", "actual" expressão: "classificacao".
+Esperado: "Sobrepeso"
+Mas foi:  ""
+-----------^
+  Rastreamento de pilha:
+     at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowAssertAreEqualFailed(Object expected, Object actual, String userMessage) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 665
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.AreEqual[T](T expected, T actual, IEqualityComparer`1 comparer, String message, String expectedExpression, String actualExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 492
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.AreEqual[T](T expected, T actual, String message, String expectedExpression, String actualExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 405
+   at CalculadoraIMC.Tests.MSTest.OperacoesTests.ClassificarIMC_ValoresEntreFaixas_SaoClassificados(Double imc, String classificacaoEsperada) in tests\CalculadoraIMC.Tests.MSTest\OperacoesTests.cs:line 105
+   at InvokeStub_OperacoesTests.ClassificarIMC_ValoresEntreFaixas_SaoClassificados(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+  Com falha ObterGrauObesidade_IMCInvalido_LancaExcecao (-5) [< 1 ms]
+  Mensagem de erro:
+   Assert.ThrowsExactly falhou. Tipo de exceção esperado:<System.ArgumentOutOfRangeException> mas nenhuma exceção foi lançada. Expressão "action": "() => _operacoes.ObterGrauObesidade(imc)".
+  Rastreamento de pilha:
+     at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.<>c__DisplayClass226_0`1.<IsThrowsFailing>b__0(String userMessage) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 593
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowsException[TException](Action action, Boolean isStrictType, String message, String actionExpression, String assertMethodName) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 330
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowsExactly[TException](Func`1 action, String message, String actionExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 272
+   at CalculadoraIMC.Tests.MSTest.OperacoesTests.ObterGrauObesidade_IMCInvalido_LancaExcecao(Double imc) in tests\CalculadoraIMC.Tests.MSTest\OperacoesTests.cs:line 143
+   at InvokeStub_OperacoesTests.ObterGrauObesidade_IMCInvalido_LancaExcecao(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+  Com falha ObterGrauObesidade_IMCInvalido_LancaExcecao (0) [< 1 ms]
+  Mensagem de erro:
+   Assert.ThrowsExactly falhou. Tipo de exceção esperado:<System.ArgumentOutOfRangeException> mas nenhuma exceção foi lançada. Expressão "action": "() => _operacoes.ObterGrauObesidade(imc)".
+  Rastreamento de pilha:
+     at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.<>c__DisplayClass226_0`1.<IsThrowsFailing>b__0(String userMessage) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 593
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowsException[TException](Action action, Boolean isStrictType, String message, String actionExpression, String assertMethodName) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 330
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowsExactly[TException](Func`1 action, String message, String actionExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs:line 272
+   at CalculadoraIMC.Tests.MSTest.OperacoesTests.ObterGrauObesidade_IMCInvalido_LancaExcecao(Double imc) in tests\CalculadoraIMC.Tests.MSTest\OperacoesTests.cs:line 143
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+  Com falha CalcularEClassificar_RetornaClassificacaoCorreta (70,1,75,"Normal") [< 1 ms]
+  Mensagem de erro:
+   Assert.AreEqual falhou. Comprimento esperado da cadeia de caracteres 6, mas foi 15. Expressão "expected": "classificacaoEsperada", "actual" expressão: "classificacao".
+Esperado: "Normal"
+Mas foi:  "Obesidade Grave"
+-----------^
+  Rastreamento de pilha:
+     at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowAssertAreEqualFailed(Object expected, Object actual, String userMessage) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 665
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.AreEqual[T](T expected, T actual, IEqualityComparer`1 comparer, String message, String expectedExpression, String actualExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 492
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.AreEqual[T](T expected, T actual, String message, String expectedExpression, String actualExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 405
+   at CalculadoraIMC.Tests.MSTest.OperacoesTests.CalcularEClassificar_RetornaClassificacaoCorreta(Double peso, Double altura, String classificacaoEsperada) in tests\CalculadoraIMC.Tests.MSTest\OperacoesTests.cs:line 162
+   at InvokeStub_OperacoesTests.CalcularEClassificar_RetornaClassificacaoCorreta(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+  Com falha CalcularEClassificar_RetornaClassificacaoCorreta (100,1,8,"Obesidade") [< 1 ms]
+  Mensagem de erro:
+   Assert.AreEqual falhou. Comprimento esperado da cadeia de caracteres 9, mas foi 15. Expressão "expected": "classificacaoEsperada", "actual" expressão: "classificacao".
+Esperado: "Obesidade"
+Mas foi:  "Obesidade Grave"
+--------------------^
+  Rastreamento de pilha:
+     at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowAssertAreEqualFailed(Object expected, Object actual, String userMessage) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 665
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.AreEqual[T](T expected, T actual, IEqualityComparer`1 comparer, String message, String expectedExpression, String actualExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 492
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.AreEqual[T](T expected, T actual, String message, String expectedExpression, String actualExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 405
+   at CalculadoraIMC.Tests.MSTest.OperacoesTests.CalcularEClassificar_RetornaClassificacaoCorreta(Double peso, Double altura, String classificacaoEsperada) in tests\CalculadoraIMC.Tests.MSTest\OperacoesTests.cs:line 162
+   at InvokeStub_OperacoesTests.CalcularEClassificar_RetornaClassificacaoCorreta(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+  Com falha CalcularEClassificar_RetornaClassificacaoCorreta (85,1,75,"Sobrepeso") [< 1 ms]
+  Mensagem de erro:
+   Assert.AreEqual falhou. Comprimento esperado da cadeia de caracteres 9, mas foi 15. Expressão "expected": "classificacaoEsperada", "actual" expressão: "classificacao".
+Esperado: "Sobrepeso"
+Mas foi:  "Obesidade Grave"
+-----------^
+  Rastreamento de pilha:
+     at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowAssertAreEqualFailed(Object expected, Object actual, String userMessage) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 665
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.AreEqual[T](T expected, T actual, IEqualityComparer`1 comparer, String message, String expectedExpression, String actualExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 492
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.AreEqual[T](T expected, T actual, String message, String expectedExpression, String actualExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 405
+   at CalculadoraIMC.Tests.MSTest.OperacoesTests.CalcularEClassificar_RetornaClassificacaoCorreta(Double peso, Double altura, String classificacaoEsperada) in tests\CalculadoraIMC.Tests.MSTest\OperacoesTests.cs:line 162
+   at InvokeStub_OperacoesTests.CalcularEClassificar_RetornaClassificacaoCorreta(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+  Com falha CalcularEClassificar_RetornaClassificacaoCorreta (45,1,7,"Magreza") [< 1 ms]
+  Mensagem de erro:
+   Assert.AreEqual falhou. Comprimento esperado da cadeia de caracteres 7, mas foi 15. Expressão "expected": "classificacaoEsperada", "actual" expressão: "classificacao".
+Esperado: "Magreza"
+Mas foi:  "Obesidade Grave"
+-----------^
+  Rastreamento de pilha:
+     at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowAssertAreEqualFailed(Object expected, Object actual, String userMessage) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 665
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.AreEqual[T](T expected, T actual, IEqualityComparer`1 comparer, String message, String expectedExpression, String actualExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 492
+   at Microsoft.VisualStudio.TestTools.UnitTesting.Assert.AreEqual[T](T expected, T actual, String message, String expectedExpression, String actualExpression) in /_/src/TestFramework/TestFramework/Assertions/Assert.AreEqual.cs:line 405
+   at CalculadoraIMC.Tests.MSTest.OperacoesTests.CalcularEClassificar_RetornaClassificacaoCorreta(Double peso, Double altura, String classificacaoEsperada) in tests\CalculadoraIMC.Tests.MSTest\OperacoesTests.cs:line 162
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+
+Com falha! – Com falha:    24, Aprovado:    18, Ignorado:     0, Total:    42, Duração: 67 ms - CalculadoraIMC.Tests.MSTest.dll (net10.0)
+[xUnit.net 00:00:00.54]     Fluxo completo: peso e altura geram a classificação correta(peso: 45, altura: 1,7, classificacaoEsperada: "Magreza") [FAIL]
+[xUnit.net 00:00:00.54]     Fluxo completo: peso e altura geram a classificação correta(peso: 85, altura: 1,75, classificacaoEsperada: "Sobrepeso") [FAIL]
+[xUnit.net 00:00:00.54]     Fluxo completo: peso e altura geram a classificação correta(peso: 70, altura: 1,75, classificacaoEsperada: "Normal") [FAIL]
+  Com falha Fluxo completo: peso e altura geram a classificação correta(peso: 45, altura: 1,7, classificacaoEsperada: "Magreza") [1 ms]
+  Mensagem de erro:
+   Assert.Equal() Failure: Strings differ
+           ↓ (pos 0)
+Expected: "Magreza"
+Actual:   "Obesidade Grave"
+           ↑ (pos 0)
+  Rastreamento de pilha:
+     at CalculadoraIMC.Tests.xUnit.OperacoesTests.CalcularEClassificar_RetornaClassificacaoCorreta(Double peso, Double altura, String classificacaoEsperada) in tests\CalculadoraIMC.Tests.xUnit\OperacoesTests.cs:line 156
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+  Com falha Fluxo completo: peso e altura geram a classificação correta(peso: 85, altura: 1,75, classificacaoEsperada: "Sobrepeso") [< 1 ms]
+  Mensagem de erro:
+   Assert.Equal() Failure: Strings differ
+           ↓ (pos 0)
+Expected: "Sobrepeso"
+Actual:   "Obesidade Grave"
+           ↑ (pos 0)
+  Rastreamento de pilha:
+     at CalculadoraIMC.Tests.xUnit.OperacoesTests.CalcularEClassificar_RetornaClassificacaoCorreta(Double peso, Double altura, String classificacaoEsperada) in tests\CalculadoraIMC.Tests.xUnit\OperacoesTests.cs:line 156
+   at InvokeStub_OperacoesTests.CalcularEClassificar_RetornaClassificacaoCorreta(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+  Com falha Fluxo completo: peso e altura geram a classificação correta(peso: 70, altura: 1,75, classificacaoEsperada: "Normal") [< 1 ms]
+  Mensagem de erro:
+   Assert.Equal() Failure: Strings differ
+           ↓ (pos 0)
+Expected: "Normal"
+Actual:   "Obesidade Grave"
+           ↑ (pos 0)
+  Rastreamento de pilha:
+     at CalculadoraIMC.Tests.xUnit.OperacoesTests.CalcularEClassificar_RetornaClassificacaoCorreta(Double peso, Double altura, String classificacaoEsperada) in tests\CalculadoraIMC.Tests.xUnit\OperacoesTests.cs:line 156
+   at InvokeStub_OperacoesTests.CalcularEClassificar_RetornaClassificacaoCorreta(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+[xUnit.net 00:00:00.56]     Fluxo completo: peso e altura geram a classificação correta(peso: 100, altura: 1,8, classificacaoEsperada: "Obesidade") [FAIL]
+[xUnit.net 00:00:00.56]     CalcularIMC: peso e altura válidos retornam o IMC correto(peso: 70, altura: 1,75, imcEsperado: 22,859999999999999) [FAIL]
+[xUnit.net 00:00:00.56]     CalcularIMC: peso e altura válidos retornam o IMC correto(peso: 130, altura: 1,7, imcEsperado: 44,979999999999997) [FAIL]
+[xUnit.net 00:00:00.56]     CalcularIMC: peso e altura válidos retornam o IMC correto(peso: 45, altura: 1,7, imcEsperado: 15,57) [FAIL]
+[xUnit.net 00:00:00.56]     CalcularIMC: peso e altura válidos retornam o IMC correto(peso: 50, altura: 1,6000000000000001, imcEsperado: 19,530000000000001) [FAIL]
+[xUnit.net 00:00:00.56]     CalcularIMC: peso e altura válidos retornam o IMC correto(peso: 100, altura: 1,8, imcEsperado: 30,859999999999999) [FAIL]
+[xUnit.net 00:00:00.56]     ClassificarIMC: IMC zero, negativo ou inválido lança exceção(imc: -5) [FAIL]
+[xUnit.net 00:00:00.56]     ClassificarIMC: IMC zero, negativo ou inválido lança exceção(imc: 0) [FAIL]
+[xUnit.net 00:00:00.56]     ClassificarIMC: IMC zero, negativo ou inválido lança exceção(imc: NaN) [FAIL]
+  Com falha Fluxo completo: peso e altura geram a classificação correta(peso: 100, altura: 1,8, classificacaoEsperada: "Obesidade") [< 1 ms]
+  Mensagem de erro:
+   Assert.Equal() Failure: Strings differ
+Expected: "Obesidade"
+Actual:   "Obesidade Grave"
+                    ↑ (pos 9)
+  Rastreamento de pilha:
+     at CalculadoraIMC.Tests.xUnit.OperacoesTests.CalcularEClassificar_RetornaClassificacaoCorreta(Double peso, Double altura, String classificacaoEsperada) in tests\CalculadoraIMC.Tests.xUnit\OperacoesTests.cs:line 156
+   at InvokeStub_OperacoesTests.CalcularEClassificar_RetornaClassificacaoCorreta(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+  Com falha CalcularIMC: peso e altura válidos retornam o IMC correto(peso: 70, altura: 1,75, imcEsperado: 22,859999999999999) [< 1 ms]
+  Mensagem de erro:
+   Assert.Equal() Failure: Values are not within 2 decimal places
+Expected: 22,859999999999999 (rounded from 22,859999999999999)
+Actual:   70 (rounded from 70)
+  Rastreamento de pilha:
+     at CalculadoraIMC.Tests.xUnit.OperacoesTests.CalcularIMC_ValoresValidos_RetornaIMCCorreto(Double peso, Double altura, Double imcEsperado) in tests\CalculadoraIMC.Tests.xUnit\OperacoesTests.cs:line 34
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+  Com falha CalcularIMC: peso e altura válidos retornam o IMC correto(peso: 130, altura: 1,7, imcEsperado: 44,979999999999997) [< 1 ms]
+  Mensagem de erro:
+   Assert.Equal() Failure: Values are not within 2 decimal places
+Expected: 44,979999999999997 (rounded from 44,979999999999997)
+Actual:   130 (rounded from 130)
+  Rastreamento de pilha:
+     at CalculadoraIMC.Tests.xUnit.OperacoesTests.CalcularIMC_ValoresValidos_RetornaIMCCorreto(Double peso, Double altura, Double imcEsperado) in tests\CalculadoraIMC.Tests.xUnit\OperacoesTests.cs:line 34
+   at InvokeStub_OperacoesTests.CalcularIMC_ValoresValidos_RetornaIMCCorreto(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+  Com falha CalcularIMC: peso e altura válidos retornam o IMC correto(peso: 45, altura: 1,7, imcEsperado: 15,57) [< 1 ms]
+  Mensagem de erro:
+   Assert.Equal() Failure: Values are not within 2 decimal places
+Expected: 15,57 (rounded from 15,57)
+Actual:   45 (rounded from 45)
+  Rastreamento de pilha:
+     at CalculadoraIMC.Tests.xUnit.OperacoesTests.CalcularIMC_ValoresValidos_RetornaIMCCorreto(Double peso, Double altura, Double imcEsperado) in tests\CalculadoraIMC.Tests.xUnit\OperacoesTests.cs:line 34
+   at InvokeStub_OperacoesTests.CalcularIMC_ValoresValidos_RetornaIMCCorreto(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+  Com falha CalcularIMC: peso e altura válidos retornam o IMC correto(peso: 50, altura: 1,6000000000000001, imcEsperado: 19,530000000000001) [< 1 ms]
+  Mensagem de erro:
+   Assert.Equal() Failure: Values are not within 2 decimal places
+Expected: 19,530000000000001 (rounded from 19,530000000000001)
+Actual:   50 (rounded from 50)
+  Rastreamento de pilha:
+     at CalculadoraIMC.Tests.xUnit.OperacoesTests.CalcularIMC_ValoresValidos_RetornaIMCCorreto(Double peso, Double altura, Double imcEsperado) in tests\CalculadoraIMC.Tests.xUnit\OperacoesTests.cs:line 34
+   at InvokeStub_OperacoesTests.CalcularIMC_ValoresValidos_RetornaIMCCorreto(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+  Com falha CalcularIMC: peso e altura válidos retornam o IMC correto(peso: 100, altura: 1,8, imcEsperado: 30,859999999999999) [< 1 ms]
+  Mensagem de erro:
+   Assert.Equal() Failure: Values are not within 2 decimal places
+Expected: 30,859999999999999 (rounded from 30,859999999999999)
+Actual:   100 (rounded from 100)
+  Rastreamento de pilha:
+     at CalculadoraIMC.Tests.xUnit.OperacoesTests.CalcularIMC_ValoresValidos_RetornaIMCCorreto(Double peso, Double altura, Double imcEsperado) in tests\CalculadoraIMC.Tests.xUnit\OperacoesTests.cs:line 34
+   at InvokeStub_OperacoesTests.CalcularIMC_ValoresValidos_RetornaIMCCorreto(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+  Com falha ClassificarIMC: IMC zero, negativo ou inválido lança exceção(imc: -5) [1 ms]
+  Mensagem de erro:
+   Assert.Throws() Failure: No exception was thrown
+Expected: typeof(System.ArgumentOutOfRangeException)
+  Rastreamento de pilha:
+     at CalculadoraIMC.Tests.xUnit.OperacoesTests.ClassificarIMC_IMCInvalido_LancaExcecao(Double imc) in tests\CalculadoraIMC.Tests.xUnit\OperacoesTests.cs:line 109
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+  Com falha ClassificarIMC: IMC zero, negativo ou inválido lança exceção(imc: 0) [< 1 ms]
+  Mensagem de erro:
+   Assert.Throws() Failure: No exception was thrown
+Expected: typeof(System.ArgumentOutOfRangeException)
+  Rastreamento de pilha:
+     at CalculadoraIMC.Tests.xUnit.OperacoesTests.ClassificarIMC_IMCInvalido_LancaExcecao(Double imc) in tests\CalculadoraIMC.Tests.xUnit\OperacoesTests.cs:line 109
+   at InvokeStub_OperacoesTests.ClassificarIMC_IMCInvalido_LancaExcecao(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+  Com falha ClassificarIMC: IMC zero, negativo ou inválido lança exceção(imc: NaN) [< 1 ms]
+  Mensagem de erro:
+   Assert.Throws() Failure: No exception was thrown
+Expected: typeof(System.ArgumentOutOfRangeException)
+  Rastreamento de pilha:
+     at CalculadoraIMC.Tests.xUnit.OperacoesTests.ClassificarIMC_IMCInvalido_LancaExcecao(Double imc) in tests\CalculadoraIMC.Tests.xUnit\OperacoesTests.cs:line 109
+   at InvokeStub_OperacoesTests.ClassificarIMC_IMCInvalido_LancaExcecao(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+[xUnit.net 00:00:00.57]     ClassificarIMC: classifica conforme a tabela Abeso(imc: 40, classificacaoEsperada: "Obesidade Grave") [FAIL]
+  Com falha ClassificarIMC: classifica conforme a tabela Abeso(imc: 40, classificacaoEsperada: "Obesidade Grave") [< 1 ms]
+  Mensagem de erro:
+   Assert.Equal() Failure: Strings differ
+           ↓ (pos 0)
+Expected: "Obesidade Grave"
+Actual:   ""
+  Rastreamento de pilha:
+     at CalculadoraIMC.Tests.xUnit.OperacoesTests.ClassificarIMC_ConformeTabelaAbeso(Double imc, String classificacaoEsperada) in tests\CalculadoraIMC.Tests.xUnit\OperacoesTests.cs:line 87
+   at InvokeStub_OperacoesTests.ClassificarIMC_ConformeTabelaAbeso(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+[xUnit.net 00:00:00.57]     CalcularIMC: altura zero ou negativa lança exceção(altura: 0) [FAIL]
+[xUnit.net 00:00:00.57]     CalcularIMC: altura zero ou negativa lança exceção(altura: -1,75) [FAIL]
+[xUnit.net 00:00:00.57]     ObterGrauObesidade: IMC zero, negativo ou inválido lança exceção(imc: NaN) [FAIL]
+[xUnit.net 00:00:00.57]     ObterGrauObesidade: IMC zero, negativo ou inválido lança exceção(imc: 0) [FAIL]
+[xUnit.net 00:00:00.57]     ObterGrauObesidade: IMC zero, negativo ou inválido lança exceção(imc: -5) [FAIL]
+  Com falha CalcularIMC: altura zero ou negativa lança exceção(altura: 0) [< 1 ms]
+  Mensagem de erro:
+   Assert.Throws() Failure: No exception was thrown
+Expected: typeof(System.ArgumentOutOfRangeException)
+  Rastreamento de pilha:
+     at CalculadoraIMC.Tests.xUnit.OperacoesTests.CalcularIMC_AlturaZeroOuNegativa_LancaExcecao(Double altura) in tests\CalculadoraIMC.Tests.xUnit\OperacoesTests.cs:line 52
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+  Com falha CalcularIMC: altura zero ou negativa lança exceção(altura: -1,75) [< 1 ms]
+  Mensagem de erro:
+   Assert.Throws() Failure: No exception was thrown
+Expected: typeof(System.ArgumentOutOfRangeException)
+  Rastreamento de pilha:
+     at CalculadoraIMC.Tests.xUnit.OperacoesTests.CalcularIMC_AlturaZeroOuNegativa_LancaExcecao(Double altura) in tests\CalculadoraIMC.Tests.xUnit\OperacoesTests.cs:line 52
+   at InvokeStub_OperacoesTests.CalcularIMC_AlturaZeroOuNegativa_LancaExcecao(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+  Com falha ObterGrauObesidade: IMC zero, negativo ou inválido lança exceção(imc: NaN) [< 1 ms]
+  Mensagem de erro:
+   Assert.Throws() Failure: No exception was thrown
+Expected: typeof(System.ArgumentOutOfRangeException)
+  Rastreamento de pilha:
+     at CalculadoraIMC.Tests.xUnit.OperacoesTests.ObterGrauObesidade_IMCInvalido_LancaExcecao(Double imc) in tests\CalculadoraIMC.Tests.xUnit\OperacoesTests.cs:line 137
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+  Com falha ObterGrauObesidade: IMC zero, negativo ou inválido lança exceção(imc: 0) [< 1 ms]
+  Mensagem de erro:
+   Assert.Throws() Failure: No exception was thrown
+Expected: typeof(System.ArgumentOutOfRangeException)
+  Rastreamento de pilha:
+     at CalculadoraIMC.Tests.xUnit.OperacoesTests.ObterGrauObesidade_IMCInvalido_LancaExcecao(Double imc) in tests\CalculadoraIMC.Tests.xUnit\OperacoesTests.cs:line 137
+   at InvokeStub_OperacoesTests.ObterGrauObesidade_IMCInvalido_LancaExcecao(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+  Com falha ObterGrauObesidade: IMC zero, negativo ou inválido lança exceção(imc: -5) [< 1 ms]
+  Mensagem de erro:
+   Assert.Throws() Failure: No exception was thrown
+Expected: typeof(System.ArgumentOutOfRangeException)
+  Rastreamento de pilha:
+     at CalculadoraIMC.Tests.xUnit.OperacoesTests.ObterGrauObesidade_IMCInvalido_LancaExcecao(Double imc) in tests\CalculadoraIMC.Tests.xUnit\OperacoesTests.cs:line 137
+   at InvokeStub_OperacoesTests.ObterGrauObesidade_IMCInvalido_LancaExcecao(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+[xUnit.net 00:00:00.57]     ClassificarIMC: valores entre as faixas da tabela (ex.: 24,95) também são classificados(imc: 39,950000000000003, classificacaoEsperada: "Obesidade") [FAIL]
+[xUnit.net 00:00:00.57]     ClassificarIMC: valores entre as faixas da tabela (ex.: 24,95) também são classificados(imc: 24,949999999999999, classificacaoEsperada: "Normal") [FAIL]
+[xUnit.net 00:00:00.57]     ClassificarIMC: valores entre as faixas da tabela (ex.: 24,95) também são classificados(imc: 29,949999999999999, classificacaoEsperada: "Sobrepeso") [FAIL]
+[xUnit.net 00:00:00.57]     CalcularIMC: altura informada em centímetros lança exceção [FAIL]
+[xUnit.net 00:00:00.57]     CalcularIMC: peso zero ou negativo lança exceção(peso: 0) [FAIL]
+[xUnit.net 00:00:00.57]     CalcularIMC: peso zero ou negativo lança exceção(peso: -70) [FAIL]
+  Com falha ClassificarIMC: valores entre as faixas da tabela (ex.: 24,95) também são classificados(imc: 39,950000000000003, classificacaoEsperada: "Obesidade") [< 1 ms]
+  Mensagem de erro:
+   Assert.Equal() Failure: Strings differ
+           ↓ (pos 0)
+Expected: "Obesidade"
+Actual:   ""
+  Rastreamento de pilha:
+     at CalculadoraIMC.Tests.xUnit.OperacoesTests.ClassificarIMC_ValoresEntreFaixas_SaoClassificados(Double imc, String classificacaoEsperada) in tests\CalculadoraIMC.Tests.xUnit\OperacoesTests.cs:line 99
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+  Com falha ClassificarIMC: valores entre as faixas da tabela (ex.: 24,95) também são classificados(imc: 24,949999999999999, classificacaoEsperada: "Normal") [< 1 ms]
+  Mensagem de erro:
+   Assert.Equal() Failure: Strings differ
+           ↓ (pos 0)
+Expected: "Normal"
+Actual:   ""
+  Rastreamento de pilha:
+     at CalculadoraIMC.Tests.xUnit.OperacoesTests.ClassificarIMC_ValoresEntreFaixas_SaoClassificados(Double imc, String classificacaoEsperada) in tests\CalculadoraIMC.Tests.xUnit\OperacoesTests.cs:line 99
+   at InvokeStub_OperacoesTests.ClassificarIMC_ValoresEntreFaixas_SaoClassificados(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+  Com falha ClassificarIMC: valores entre as faixas da tabela (ex.: 24,95) também são classificados(imc: 29,949999999999999, classificacaoEsperada: "Sobrepeso") [< 1 ms]
+  Mensagem de erro:
+   Assert.Equal() Failure: Strings differ
+           ↓ (pos 0)
+Expected: "Sobrepeso"
+Actual:   ""
+  Rastreamento de pilha:
+     at CalculadoraIMC.Tests.xUnit.OperacoesTests.ClassificarIMC_ValoresEntreFaixas_SaoClassificados(Double imc, String classificacaoEsperada) in tests\CalculadoraIMC.Tests.xUnit\OperacoesTests.cs:line 99
+   at InvokeStub_OperacoesTests.ClassificarIMC_ValoresEntreFaixas_SaoClassificados(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+  Com falha CalcularIMC: altura informada em centímetros lança exceção [< 1 ms]
+  Mensagem de erro:
+   Assert.Throws() Failure: No exception was thrown
+Expected: typeof(System.ArgumentOutOfRangeException)
+  Rastreamento de pilha:
+     at CalculadoraIMC.Tests.xUnit.OperacoesTests.CalcularIMC_AlturaEmCentimetros_LancaExcecao() in tests\CalculadoraIMC.Tests.xUnit\OperacoesTests.cs:line 61
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+  Com falha CalcularIMC: peso zero ou negativo lança exceção(peso: 0) [< 1 ms]
+  Mensagem de erro:
+   Assert.Throws() Failure: No exception was thrown
+Expected: typeof(System.ArgumentOutOfRangeException)
+  Rastreamento de pilha:
+     at CalculadoraIMC.Tests.xUnit.OperacoesTests.CalcularIMC_PesoZeroOuNegativo_LancaExcecao(Double peso) in tests\CalculadoraIMC.Tests.xUnit\OperacoesTests.cs:line 43
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+  Com falha CalcularIMC: peso zero ou negativo lança exceção(peso: -70) [< 1 ms]
+  Mensagem de erro:
+   Assert.Throws() Failure: No exception was thrown
+Expected: typeof(System.ArgumentOutOfRangeException)
+  Rastreamento de pilha:
+     at CalculadoraIMC.Tests.xUnit.OperacoesTests.CalcularIMC_PesoZeroOuNegativo_LancaExcecao(Double peso) in tests\CalculadoraIMC.Tests.xUnit\OperacoesTests.cs:line 43
+   at InvokeStub_OperacoesTests.CalcularIMC_PesoZeroOuNegativo_LancaExcecao(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+
+Com falha! – Com falha:    24, Aprovado:    18, Ignorado:     0, Total:    42, Duração: 153 ms - CalculadoraIMC.Tests.xUnit.dll (net10.0)

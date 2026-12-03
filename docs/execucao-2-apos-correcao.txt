@@ -1,0 +1,13 @@
+  Determinando os projetos a serem restaurados...
+  Todos os projetos estão atualizados para restauração.
+  CalculadoraIMC -> src\CalculadoraIMC\bin\Debug\net10.0\CalculadoraIMC.dll
+  CalculadoraIMC.Tests.MSTest -> tests\CalculadoraIMC.Tests.MSTest\bin\Debug\net10.0\CalculadoraIMC.Tests.MSTest.dll
+  CalculadoraIMC.Tests.xUnit -> tests\CalculadoraIMC.Tests.xUnit\bin\Debug\net10.0\CalculadoraIMC.Tests.xUnit.dll
+Execução de teste para tests\CalculadoraIMC.Tests.MSTest\bin\Debug\net10.0\CalculadoraIMC.Tests.MSTest.dll (.NETCoreApp,Version=v10.0)
+Execução de teste para tests\CalculadoraIMC.Tests.xUnit\bin\Debug\net10.0\CalculadoraIMC.Tests.xUnit.dll (.NETCoreApp,Version=v10.0)
+1 arquivos de teste no total corresponderam ao padrão especificado.
+1 arquivos de teste no total corresponderam ao padrão especificado.
+
+Aprovado!  – Com falha:     0, Aprovado:    42, Ignorado:     0, Total:    42, Duração: 65 ms - CalculadoraIMC.Tests.MSTest.dll (net10.0)
+
+Aprovado!  – Com falha:     0, Aprovado:    42, Ignorado:     0, Total:    42, Duração: 40 ms - CalculadoraIMC.Tests.xUnit.dll (net10.0)
