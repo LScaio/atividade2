@@ -3,8 +3,7 @@
 | | |
 |---|---|
 | **Atividade** | Testar as unidades de uma calculadora de IMC (cálculo + classificação Abeso) — SA2, Desafio 2 |
-| **Aluno(a)** | _preencher_ |
-| **Turma** | _preencher_ |
+| **Aluno(a)** | _Caio César_ |
 | **Data** | 02/12/2026 |
 | **Repositório** | _(https://github.com/LScaio/atividade2)_ |
 
